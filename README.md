@@ -1,6 +1,6 @@
 ## Hi, I'm Souvik 👋
 
-**Data & Pricing Analyst · London**
+**Data & Pricing Analyst · London**<br>
 MSc Financial Data Science (Distinction), University of Surrey · BSc Economics with Mathematics & Statistics (First Class, ranked 1st)
 
 I turn messy commercial data into pricing and business decisions. I've worked on apartment pricing and
