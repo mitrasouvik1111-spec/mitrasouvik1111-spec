@@ -1,0 +1,46 @@
+## Hi, I'm Souvik 👋
+
+**Data & Pricing Analyst · London**
+MSc Financial Data Science (Distinction), University of Surrey · BSc Economics with Mathematics & Statistics (First Class, ranked 1st)
+
+I turn messy commercial data into pricing and business decisions. I've worked on apartment pricing and
+brokerage charges in real estate, commission-rate pricing for 5,000+ brokerage clients at Kotak Securities,
+MI reporting for national leadership, and NHS/private billing analytics at Nuffield Health.
+
+🎯 **Looking for:** Pricing Analyst · Data Analyst · Junior Data Scientist roles in the UK
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mitrasouvik1111-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mitrasouvik1111)
+
+---
+
+### 📌 Featured projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Motor Insurance Pricing: GLM vs GBM**](https://github.com/mitrasouvik1111-spec/insurance-pricing-glm) | Frequency/severity GLMs on 678k policies, rating relativities, lift & Gini; LightGBM challenger ranks risk 10% better | Python · statsmodels · LightGBM |
+| [**Retail Price Elasticity & Optimisation**](https://github.com/mitrasouvik1111-spec/retail-price-elasticity) | Elasticities from a year of UK retail transactions (naive −0.8 vs controlled −2.4), guard-railed price recommendations, live Excel scenario tool | Python · econometrics · Excel |
+| [**FX forecasting with Koopman / GEDMD**](https://github.com/mitrasouvik1111-spec/fx-gedmd-koopman) | MSc dissertation (86/100): graph-embedded dynamic mode decomposition on major USD pairs, walk-forward and Monte Carlo testing | Python · NumPy · time series |
+| [**AIG Actuarial Job Simulation**](https://github.com/mitrasouvik1111-spec/aig-actuarial-job-simulation) | Marine liability claims analysis and pure-premium pricing for a simulated client | Excel · actuarial pricing |
+| [**Customer Funnel Analysis**](https://github.com/mitrasouvik1111-spec/customer-funnel-analysis) | 5,000-user, 5-stage funnel in BigQuery; finds the 31% view-to-cart leak | SQL · BigQuery |
+| [**UK Asylum System Analysis**](https://github.com/mitrasouvik1111-spec/uk_asylum_analysis_2025) | 15 years of Home Office statistics: backlog, costs and an appeals Sankey | Python · Plotly |
+| [**EPL Score Predictor**](https://github.com/mitrasouvik1111-spec/epl-predictor) | Dixon–Coles bivariate Poisson model on live fixture data | Python · statistics |
+| [**Retail Sales & Profit Capstone**](https://github.com/mitrasouvik1111-spec/metbrains-capstone-bootcamp) | 6-category, 5-country retail dataset: cleaning, EDA, regression of profit drivers, Tableau | Python · Tableau |
+
+---
+
+### 🧰 Toolkit
+
+**Analysis & modelling:** SQL (advanced) · Python (pandas, NumPy, scikit-learn, statsmodels, LightGBM) · GLMs · regression · hypothesis testing · time-series forecasting
+**Pricing:** price elasticity · margin & revenue analysis · scenario modelling · risk relativities · lift / Gini diagnostics
+**BI & reporting:** Power BI · Tableau · Looker Studio · Excel (Power Query, VBA, pivot tables) · BigQuery
+
+### 💼 Experience snapshot
+
+- **Nuffield Health** — Imaging Administrator (2026–present): billing analytics across PMI, self-pay and NHS; automated reporting with Power Query
+- **MetBrains** — Data Analyst, remote (2026)
+- **Ashoke Ghosh & Associates** — Data / Performance Analyst (2023–25): apartment pricing, Python ETL, 9 Power BI dashboards
+- **Kotak Securities** — MIS / Technical Analyst (2022–23): volume-based commission pricing, automated MI for national leadership
+- **Netscribes (client: PitchBook)** — Analyst (2021–22): M&A / VC / PE data, >99.5% accuracy on 10,000+ records
+
+### 📜 Certifications
+SQL Advanced (HackerRank) · Tata GenAI Data Analytics (Forage) · Deloitte Data Analytics (Forage)
