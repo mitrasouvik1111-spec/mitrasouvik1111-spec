@@ -9,6 +9,7 @@ MI reporting for national leadership, and NHS/private billing analytics at Nuffi
 
 🎯 **Looking for:** Pricing Analyst · Data Analyst · Junior Data Scientist roles in the UK
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-mitrasouvik1111--spec.github.io-1d4e89?style=flat&logo=googlechrome&logoColor=white)](https://mitrasouvik1111-spec.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mitrasouvik1111-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mitrasouvik1111)
 
 ---
@@ -21,6 +22,9 @@ MI reporting for national leadership, and NHS/private billing analytics at Nuffi
 | [**Motor Insurance Pricing: GLM vs GBM**](https://github.com/mitrasouvik1111-spec/insurance-pricing-glm) | Frequency/severity GLMs on 678k policies, rating relativities, lift & Gini; LightGBM challenger ranks risk 10% better | Python · statsmodels · LightGBM |
 | [**Retail Price Elasticity & Optimisation**](https://github.com/mitrasouvik1111-spec/retail-price-elasticity) | Elasticities from a year of UK retail transactions (naive −0.8 vs controlled −2.4), guard-railed price recommendations, live Excel scenario tool | Python · econometrics · Excel |
 | [**UK Housing Market Analytics in SQL**](https://github.com/mitrasouvik1111-spec/uk-housing-market-sql) · [dashboard](https://mitrasouvik1111-spec.github.io/uk-housing-market-sql/) | 2.3M Land Registry sales in DuckDB SQL: the April 2025 stamp duty rush (+112% completions in March), round-number pricing, like-for-like new-build premium, mix-adjusted district league | SQL · DuckDB · Plotly |
+| [**Claims Reserving Back-Test**](https://github.com/mitrasouvik1111-spec/claims-reserving-backtest) | Chain ladder, Bornhuetter-Ferguson, Cape Cod and Mack checked against what 82 US motor insurers actually paid: paid CL +9.7%, incurred CL −13.2%, Mack 95% interval covered 70% | Python · actuarial |
+| [**Customer Churn → Retention Campaign**](https://github.com/mitrasouvik1111-spec/customer-churn-retention) | Logistic vs LightGBM (AUC 0.85) turned into a profit-optimised offer: contact the right 40%, reach 80% of churners, earn 3× more than contacting everyone | Python · scikit-learn · LightGBM |
+| [**A/B Test Analysis, Done Properly**](https://github.com/mitrasouvik1111-spec/ab-test-analysis) | 90k-player experiment: SRM check, CIs, bootstrap, Bayesian, power/MDE; day-7 retention −0.82 pp; peeking inflates false positives 5% → 26% | Python · statistics |
 | [**FX forecasting with Koopman / GEDMD**](https://github.com/mitrasouvik1111-spec/fx-gedmd-koopman) | MSc dissertation (86/100): graph-embedded dynamic mode decomposition on major USD pairs, walk-forward and Monte Carlo testing | Python · NumPy · time series |
 | [**AIG Actuarial Job Simulation**](https://github.com/mitrasouvik1111-spec/aig-actuarial-job-simulation) | Marine liability claims analysis and pure-premium pricing for a simulated client | Excel · actuarial pricing |
 | [**Customer Funnel Analysis**](https://github.com/mitrasouvik1111-spec/customer-funnel-analysis) | 5,000-user, 5-stage funnel in BigQuery; finds the 31% view-to-cart leak | SQL · BigQuery |
@@ -32,7 +36,7 @@ MI reporting for national leadership, and NHS/private billing analytics at Nuffi
 
 ### 🧰 Toolkit
 
-**Analysis & modelling:** SQL (advanced) · Python (pandas, NumPy, scikit-learn, statsmodels, LightGBM) · GLMs · regression · hypothesis testing · time-series forecasting
+**Analysis & modelling:** SQL (advanced) · Python (pandas, NumPy, scikit-learn, statsmodels, LightGBM) · GLMs · regression · hypothesis testing · A/B testing · time-series forecasting · loss reserving
 **Pricing:** price elasticity · margin & revenue analysis · scenario modelling · risk relativities · lift / Gini diagnostics
 **BI & reporting:** Power BI · Tableau · Looker Studio · Excel (Power Query, VBA, pivot tables) · BigQuery
 
