@@ -18,6 +18,7 @@ MI reporting for national leadership, and NHS/private billing analytics at Nuffi
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [**UK Fuel Pricing (Excel & Power BI)**](https://github.com/mitrasouvik1111-spec/uk-fuel-pricing-excel-powerbi) | Rockets and feathers: since 2020, 54% of a crude rise reaches petrol prices within a week vs 24% of a fall; 1,100-station price comparison | Excel · LINEST · Power BI · DAX |
 | [**UK Retail Sector Forecasting**](https://github.com/mitrasouvik1111-spec/retail-sales-forecasting) | ONS sales for 8 sectors to 2027: DuckDB star schema, ETS/SARIMA/Theta ensemble with rolling backtests (18% less error than benchmark), 4-page Power BI report | Python · SQL · Power BI |
 | [**Motor Insurance Pricing: GLM vs GBM**](https://github.com/mitrasouvik1111-spec/insurance-pricing-glm) | Frequency/severity GLMs on 678k policies, rating relativities, lift & Gini; LightGBM challenger ranks risk 10% better | Python · statsmodels · LightGBM |
 | [**Retail Price Elasticity & Optimisation**](https://github.com/mitrasouvik1111-spec/retail-price-elasticity) | Elasticities from a year of UK retail transactions (naive −0.8 vs controlled −2.4), guard-railed price recommendations, live Excel scenario tool | Python · econometrics · Excel |
